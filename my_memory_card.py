@@ -45,7 +45,9 @@ question_list.append(
 question_list.append(
     Question("Who is better to play with?", "With Friend", 'Alone', 'With sister', "With Brother")
 )
-
+question_list.append(
+    Question("the best grapith card ", "RTX", 'GTX', 'ASUS', "MSI")
+)
 
 
 
